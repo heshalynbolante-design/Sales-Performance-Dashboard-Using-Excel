@@ -1,5 +1,7 @@
 # Sales Performance Dashboard (Interactive Dashboard Creation Using MS Excel)
 
+![Sales Performance Dashboard]
+(Screenshot%202026-12-18%20145016.png)
 ## Project Objective
 The objective of this project is to analyze sales performance and provide a clear overview of business performance through an interactive dashboard. It aims to help businesses monitor revenue, track sales trends, evaluate product performance, and understand sales distribution across different regions and sales channels.
 
